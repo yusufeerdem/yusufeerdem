@@ -5,15 +5,19 @@ Lisede web tasarımı ve programlama okudum; bugün projelerimi **Claude** ile, 
 
 ### Projeler
 
-**[Vaziyet](https://github.com/yusufeerdem/vaziyet): konut projeleri için canlı satış paneli**
+#### [Vaziyet](https://github.com/yusufeerdem/vaziyet): konut projeleri için canlı satış paneli
+
 Hayali bir PropTech şirketi: kurumsal site, Satış Paneli ve kendi **MCP sunucusu**.
 Danışman panelde bir villayı "Satıldı" yaptığında müşteri sitesi sayfa yenilenmeden güncellenir.
 Claude'a Vaziyet'i bağlayıp Türkçe sorulabilir: "Satışta kaç villa kaldı?", "V06'yı rezerve et."
+
 [Siteyi açın](https://yusufeerdem.github.io/vaziyet/) · [Satış Paneli](https://yusufeerdem.github.io/vaziyet/panel/)
 
-**[Gökçekoy Villaları](https://github.com/yusufeerdem/Gokcekoy-Villa-Web-Sitesi): Vaziyet'in ilk müşterisi**
+#### [Gökçekoy Villaları](https://github.com/yusufeerdem/Gokcekoy-Villa-Web-Sitesi): Vaziyet'in ilk müşterisi
+
 Ege kıyısında hayali bir villa projesinin altı sayfalık sitesi: kaydırdıkça gündüzden geceye ilerleyen drone çekimi,
 tanıtım filmi ve koyun kuşbakışı fotoğrafı üzerinde canlı satış planı.
+
 [Siteyi açın](https://yusufeerdem.github.io/Gokcekoy-Villa-Web-Sitesi/)
 
 <p>
